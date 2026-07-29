@@ -1,0 +1,184 @@
+Build a full-stack web application named "Smart Interview Preparation Platform Using Artificial Intelligence."
+
+Project Objective
+
+Create an AI-powered interview preparation platform that helps students practice HR, technical, aptitude, and coding interviews. The application should provide mock interviews, evaluate user responses, track progress, and recommend topics for improvement.
+
+Technology Stack
+
+Frontend: React + Tailwind CSS
+
+Backend: Python (Flask)
+
+Database: MySQL
+
+AI Integration: OpenAI API (or a mock AI service if no API key is available)
+
+Authentication: Login & Signup with JWT
+
+Charts: Chart.js
+
+Icons: Lucide React
+
+Features
+
+Authentication
+
+User Registration
+
+Login
+
+Forgot Password
+
+User Profile
+
+Dashboard
+
+Welcome message
+
+Overall interview score
+
+Recent interview history
+
+Progress charts
+
+Daily practice streak
+
+Interview Categories
+
+HR Interview
+
+Technical Interview
+
+Aptitude Interview
+
+Coding Interview
+
+Question Bank
+
+Store 100+ interview questions
+
+Search questions
+
+Filter by category and difficulty
+
+Admin can add, edit, and delete questions
+
+AI Mock Interview
+
+Ask one question at a time
+
+User answers by typing
+
+AI evaluates:
+
+Relevance
+
+Completeness
+
+Communication quality
+
+Confidence (estimated from response quality)
+
+Generate:
+
+Score out of 100
+
+Strengths
+
+Weaknesses
+
+Suggested answer
+
+Improvement tips
+
+Coding Practice
+
+Display coding questions
+
+Code editor with syntax highlighting
+
+Run code (or simulate execution)
+
+Show sample test cases
+
+Performance Analytics
+
+Category-wise scores
+
+Weekly and monthly progress
+
+Interview history
+
+Weak topic analysis
+
+Recommendations
+
+Recommend interview questions and study topics based on previous performance.
+
+Admin Panel
+
+Manage users
+
+Manage questions
+
+View interview statistics
+
+Dashboard analytics
+
+Database Tables
+
+users
+
+questions
+
+interviews
+
+responses
+
+scores
+
+recommendations
+
+admin
+
+UI Requirements
+
+Modern responsive design
+
+Blue and white professional theme
+
+Sidebar navigation
+
+Cards with shadows
+
+Dark mode support
+
+Mobile-friendly layout
+
+Smooth animations
+
+Folder Structure
+
+frontend/backend/database/assets/docs/
+
+Deliverables
+
+Generate:
+
+Complete source code
+
+Responsive UI
+
+MySQL database schema
+
+SQL file
+
+API documentation
+
+README.md
+
+Installation guide
+
+Sample data for testing
+
